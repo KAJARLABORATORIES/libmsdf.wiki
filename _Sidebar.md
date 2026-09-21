@@ -1,3 +1,3 @@
 **Getting Started**
 
-- [Adding custom fonts](url)
+- [Adding custom fonts](Adding-custom-fonts)
