@@ -1,3 +1,3 @@
 **Getting Started**
 
-- [Adding custom fonts](Adding-custom-fonts)
+- [Setting Up MSDF Fonts](Setting-Up-MSDF-Fonts)
